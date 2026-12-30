@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+    <html lang="en">
+<head>          
+          <meta charset="UTF-8">
+             <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                         <title>My Todo App</title>
+            <link href="./src/input.css" rel="stylesheet">                   
+                                                                   </head>
+    <body>
+        <header><h1>My Daily Tasks</h1>
+        
+        </header>
+            <main>
+                <section>
+                    <h2>Add New Tasks</h2>
+    <form>
+                     <input  type="text" placeholder="Enter Tasks Title..." required>
+                       <input type="date" required>
+             <select class="priority" required>
+                            <option value="">Select Priority</option>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+             </select>
+                             <button type="submit">Add Task</button>
+    </form>
+                </section>
+             <section class="filters">
+                               
+                                <button class="active">All</button>
+                                <button> Active</button>
+                                <button>Completed</button>
+        </section>
+                    <section>  <h2>Tasks List</h2>
+                       <ul>
+                                    <li>
+                                        <input type="checkbox">
+                                        <span class="Title">Complete HTML Assignment</span>
+                                        <span class="PriorityHigh">   High</span>
+                                        <span>2027-01-02</span>
+                                        <button>Edit</button>   <button>Delete</button> 
+                                    </li>
+
+                                
+                                <li>
+                                        <input type="checkbox" checked>
+                                        <span class="TitleCompleted">Watch CSS Tutorials</span>
+                                        <span class="PriorityMedium">Medium</span>
+                                        <span>2027-01-02</span>
+                                        <button>Edit</button>   <button>Delete</button> 
+                                    </li>
+                                    
+                                <li>
+                                        <input type="checkbox">
+                                        <span class="Title">Practice Git Commands</span>
+                                        <span class="PriorityMedium">Medium</span>
+                                        <span>2027-01-02</span>
+                                        <button>Edit</button>   <button>Delete</button> 
+                                    </li>
+                    
+                                <li>
+                                        <input type="checkbox">
+                                        <span class="Title">Buy Groceries</span>
+                                        <span class="PriorityLow">Low</span>
+                                        <span>2027-01-02</span>
+                                        <button>Edit</button>   <button>Delete</button> 
+                                    </li>
+                                
+                                <li>
+                                        <input type="checkbox" checked>
+                                        <span class="TitleCompleted">Morning Walk</span>
+                                        <span class="PriorityLow">Low</span>
+                                        <span>2027-01-02</span>
+                                        <button>Edit</button>   <button>Delete</button> 
+                                    </li>
+
+
+                                </ul>
+                            </section>
+                        
+            </main>
+
+                        <footer>
+                                    <p>&copy; 2026 My Daily Tasks DigiSkills </p>
+                        </footer>
+
+    </body>
